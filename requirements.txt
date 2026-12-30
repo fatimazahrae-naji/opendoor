@@ -1,0 +1,10 @@
+flask
+flask-cors
+torch
+torchaudio
+librosa
+soundfile
+numpy
+# only needed to re-export the browser model (export_onnx.py)
+onnx
+onnxruntime

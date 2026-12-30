@@ -1,0 +1,7 @@
+{
+  "_comment": "Startup defaults. Loaded on startup, pre-fills Settings, and is used if set. mode: builtin (real model, runs in the browser) | random | open | no | server",
+  "mode": "builtin",
+  "serverIp": "127.0.0.1",
+  "serverPort": "8000",
+  "serverPath": "/decide"
+}
